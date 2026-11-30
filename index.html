@@ -79,7 +79,7 @@
           <button id="info-button" data-overlay="info-overlay" type="button">
             ?
           </button>
-          <h1 id="title" class="title hivemindle">
+          <h1 id="game-title" class="game-title hivemindle">
             <div class="center">Hivemindle</div>
           </h1>
           <button id="stats-button" data-overlay="stats-overlay" type="button">
@@ -97,10 +97,12 @@
           <div id="text-container"></div>
         </div>
         <div id="game-stats"></div>
-        <div id="NTA-guess-container">
-          <div id="warning-toast" class="animate__animated hide">
-            <div class="center">Invalid guess</div>
-          </div>
+        <div id="warning-toast" class="animate__animated center hide">
+          <div class="center" id="invalid">Invalid guess</div>
+        </div>
+        <div id="guesses-container">
+          <div id="NTA-guess-container">
+          <p class="center">NTA %</p>
           <div id="1NTA" class="guess-container"></div>
           <div id="2NTA" class="guess-container"></div>
           <div id="3NTA" class="guess-container"></div>
@@ -112,19 +114,17 @@
             class="guess-container transparent-background"
           >
             <div id="text-input-container">
-              <div id="input-label">%</div>
               <input
                 id="NTA-guess-input"
                 type="text"
                 placeholder="Enter a guess..."
               />
+              <div id="input-label">%</div>
             </div>
           </div>
         </div>
         <div id="YTA-guess-container">
-          <div id="warning-toast" class="animate__animated hide">
-            <div class="center">Invalid guess</div>
-          </div>
+          <p class="center">YTA %</p>
           <div id="1YTA" class="guess-container"></div>
           <div id="2YTA" class="guess-container"></div>
           <div id="3YTA" class="guess-container"></div>
@@ -136,19 +136,17 @@
             class="guess-container transparent-background"
           >
             <div id="text-input-container">
-              <div id="input-label">%</div>
               <input
                 id="YTA-guess-input"
                 type="text"
                 placeholder="Enter a guess..."
               />
+              <div id="input-label">%</div>
             </div>
           </div>
         </div>
         <div id="ESH-guess-container">
-          <div id="warning-toast" class="animate__animated hide">
-            <div class="center">Invalid guess</div>
-          </div>
+          <p class="center">ESH %</p>
           <div id="1ESH" class="guess-container"></div>
           <div id="2ESH" class="guess-container"></div>
           <div id="3ESH" class="guess-container"></div>
@@ -160,19 +158,17 @@
             class="guess-container transparent-background"
           >
             <div id="text-input-container">
-              <div id="input-label">%</div>
               <input
                 id="ESH-guess-input"
                 type="text"
                 placeholder="Enter a guess..."
               />
+              <div id="input-label">%</div>
             </div>
           </div>
         </div>
         <div id="NAH-guess-container">
-          <div id="warning-toast" class="animate__animated hide">
-            <div class="center">Invalid guess</div>
-          </div>
+          <p class="center">NAH %</p>
           <div id="1NAH" class="guess-container"></div>
           <div id="2NAH" class="guess-container"></div>
           <div id="3NAH" class="guess-container"></div>
@@ -184,15 +180,61 @@
             class="guess-container transparent-background"
           >
             <div id="text-input-container">
-              <div id="input-label">%</div>
               <input
                 id="NAH-guess-input"
                 type="text"
                 placeholder="Enter a guess..."
               />
+              <div id="input-label">%</div>
             </div>
-            <div id="button-container">
-              <button id="guess-button" class="active">SUBMIT</button>
+          </div>
+        </div>
+        <div id="button-container">
+          <button id="guess-button" class="active">SUBMIT</button>
+        </div>
+        </div>
+        <div id="info-overlay" class="overlay" style="display: none">
+          <div id="info-body" class="overlay-body">
+            <div class="info-section">
+              <h3><u>The game</u></h3>
+              <p>
+                Guess the Hivemindle in 6 tries.
+              </p>
+              <br />
+              <ul style="list-style-type: circle;">
+                <li>Each guess must be a valid number.</li>
+                <li>Incorrect guesses will guide you towards the correct value</li>
+              </ul>
+              <br />
+              <p>
+                Once you guess the correct value, you get a ✅.
+              </p>
+              <br />
+              <p>A new Hivemindle is available every day.</p>
+            </div>
+            <div class="info-section">
+              <h3><u>Examples</u></h3>
+              <div class="guess-container transparent-background">
+                <div class="guess-value-container animate__flipInX">60</div>
+                <div class="guess-direction-container animate__flipInX guess-far">&uarr;</div>
+              </div>
+              <p>First guess of 60 is too low by 10 or more of the target value</p>
+              <br />
+              <div class="guess-container transparent-background">
+                <div class="guess-value-container animate__flipInX">95</div>
+                <div class="guess-direction-container animate__flipInX guess-close">&darr;</div>
+              </div>
+              <p>Next guess of 95 is too high but within 10 or less of the target value</p>
+              <br />
+              <div class="guess-container transparent-background">
+                <div class="guess-value-container animate__flipInX">90</div>
+                <div class="guess-direction-container animate__flipInX guess-correct">&check;</div>
+              </div>
+              <p>The guess of 90 was within the margin of error, you win.</p>
+            </div>
+            <div class="info-section">
+              <p>Source code available at <a href="https://github.com/achen2291" target="_blank" noreferrer="noopener noreferrer">Github</a>.</p>
+              <p>If you have a suggestion or found a bug, submit an issue on <a href="https://github.com/achen2291/Hivemindle/issues">Github</a>.</p>
             </div>
           </div>
         </div>

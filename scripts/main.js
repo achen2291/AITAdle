@@ -73,7 +73,7 @@ Fetching game data
 
 function getGameNumber() {
   // TODO: Implement logic to get game number based on diff from today and starting date
-  return 400;
+  return 1;
 }
 
 function fetchGameData(gameNumber) {
@@ -144,7 +144,7 @@ function displayGame() {
 
   // Select game title element and update html to display post title
   const titleContainer = document.getElementById("title-container");
-  titleContainer.innerHTML = `<div class="center">${gameTitle}</div>`;
+  titleContainer.innerHTML = `<div class="center" id="title">${gameTitle}</div>`;
 }
 
 function updateGameBoard() {
@@ -668,10 +668,10 @@ function displayGuess(guess, index = gameState.guesses.length) {
     "animate__flipInX",
   );
 
-  guessValueContainerNTA.innerHTML = `%${guess.guessNTA}`;
-  guessValueContainerYTA.innerHTML = `%${guess.guessYTA}`;
-  guessValueContainerESH.innerHTML = `%${guess.guessESH}`;
-  guessValueContainerNAH.innerHTML = `%${guess.guessNAH}`;
+  guessValueContainerNTA.innerHTML = `${guess.guessNTA}%`;
+  guessValueContainerYTA.innerHTML = `${guess.guessYTA}%`;
+  guessValueContainerESH.innerHTML = `${guess.guessESH}%`;
+  guessValueContainerNAH.innerHTML = `${guess.guessNAH}%`;
 
   infoContainerNTA.classList.add(guess.closenessNTA);
   infoContainerYTA.classList.add(guess.closenessYTA);
