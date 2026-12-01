@@ -238,7 +238,7 @@ function handleInput() {
 }
 
 function copyStats() {
-  let output = `Hivemindle #${gameNumber}`;
+  let output = `Hivemindle #${gameNumber}\n`;
   if (!gameState.hasWon) {
     output += `X/${maxGameLength}\n`;
   } else {
