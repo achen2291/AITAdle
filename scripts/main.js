@@ -268,7 +268,11 @@ function copyStats() {
       case "guess-far":
         output += `🟥 `;
         break;
+      case "guess-correct":
+        output += ``;
+        break;
       default:
+        console.log(guess.closenessNTA);
         output += `How did you do that for closeness`;
         break;
     }
@@ -294,6 +298,9 @@ function copyStats() {
         break;
       case "guess-far":
         output += `🟥 `;
+        break;
+      case "guess-correct":
+        output += ``;
         break;
       default:
         output += `How did you do that for closeness`;
@@ -322,6 +329,9 @@ function copyStats() {
       case "guess-far":
         output += `🟥 `;
         break;
+      case "guess-correct":
+        output += ``;
+        break;
       default:
         output += `How did you do that for closeness`;
         break;
@@ -348,6 +358,9 @@ function copyStats() {
         break;
       case "guess-far":
         output += `🟥 `;
+        break;
+      case "guess-correct":
+        output += ``;
         break;
       default:
         output += `How did you do that for closeness`;
