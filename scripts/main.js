@@ -253,7 +253,7 @@ function copyStats() {
       case "&darr;":
         output += `⬇️`;
         break;
-      case "&check;":
+      case "✓":
         output += `✅ `;
         break;
       default:
@@ -284,7 +284,7 @@ function copyStats() {
       case "&darr;":
         output += `⬇️`;
         break;
-      case "&check;":
+      case "✓":
         output += `✅ `;
         break;
       default:
@@ -314,7 +314,7 @@ function copyStats() {
       case "&darr;":
         output += `⬇️`;
         break;
-      case "&check;":
+      case "✓":
         output += `✅ `;
         break;
       default:
@@ -344,7 +344,7 @@ function copyStats() {
       case "&darr;":
         output += `⬇️`;
         break;
-      case "&check;":
+      case "✓":
         output += `✅ `;
         break;
       default:
@@ -510,7 +510,7 @@ function checkGuess(guessNTA, guessYTA, guessESH, guessNAH) {
   // if NTA guess is within margin of error, guess is correct, assign check to direction
   if (Math.abs(guessDiffNTA) <= gameMarginOfError) {
     guessObj.closenessNTA = "guess-correct";
-    guessObj.directionNTA = "&check;";
+    guessObj.directionNTA = "✓";
   } else {
     // else shake box to let user know it was wrong
     shakeBox();
@@ -532,7 +532,7 @@ function checkGuess(guessNTA, guessYTA, guessESH, guessNAH) {
   // repeat for YTA guess
   if (Math.abs(guessDiffYTA) <= gameMarginOfError) {
     guessObj.closenessYTA = "guess-correct";
-    guessObj.directionYTA = "&check;";
+    guessObj.directionYTA = "✓";
   } else {
     shakeBox();
     if (guessDiffYTA > 0) {
@@ -549,7 +549,7 @@ function checkGuess(guessNTA, guessYTA, guessESH, guessNAH) {
   // repeat for ESH guess
   if (Math.abs(guessDiffESH) <= gameMarginOfError) {
     guessObj.closenessESH = "guess-correct";
-    guessObj.directionESH = "&check;";
+    guessObj.directionESH = "✓";
   } else {
     shakeBox();
     if (guessDiffESH > 0) {
@@ -566,7 +566,7 @@ function checkGuess(guessNTA, guessYTA, guessESH, guessNAH) {
   // repeat for NAH guess
   if (Math.abs(guessDiffNAH) <= gameMarginOfError) {
     guessObj.closenessNAH = "guess-correct";
-    guessObj.directionNAH = "&check;";
+    guessObj.directionNAH = "✓";
   } else {
     shakeBox();
     if (guessDiffNAH > 0) {

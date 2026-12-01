@@ -180,8 +180,13 @@
   margin-top: 12px;
 }
 
+[class^="guess-"] {
+  font-size: 18px;
+  color: black;
+}
+
 .guess-correct {
-  background-color: green;
+  background-color: rgb(8, 207, 8);
 }
 
 .guess-close {
@@ -189,7 +194,7 @@
 }
 
 .guess-far {
-  background-color: red;
+  background-color: rgb(252, 18, 18);
 }
 
 #warning-toast {
