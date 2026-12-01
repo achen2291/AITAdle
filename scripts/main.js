@@ -163,6 +163,7 @@ function updateGuessStat() {
 
   if (gameState.guesses.length === maxGameLength) {
     guessStats.innerHTML = `<center>You lost...</center>`;
+    // TODO: actually show the guesses you noob
     guessStats.innerHTML += `<center>The guesses were apsdoijpoqweifi</center>`;
   } else {
     guessStats.innerHTML = `Guess: ${gameState.guesses.length + 1} / ${maxGameLength}`;
@@ -170,6 +171,7 @@ function updateGuessStat() {
 }
 
 function convertToShareButton() {
+  // TODO: convert submit button to share button instead
   const containerElement = document.getElementById("input-container");
   const shareButtonElement = document.createElement("button");
   shareButtonElement.setAttribute("id", "share-button");
