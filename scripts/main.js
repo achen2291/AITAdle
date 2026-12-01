@@ -736,7 +736,7 @@ function shakeBox() {
 function switchState(event) {
   const overlayButtonClicked = event.currentTarget.dataset.overlay;
   const overlayElement = document.getElementById(overlayButtonClicked);
-  const title = document.getElementById("title");
+  const title = document.getElementById("game-title");
 
   if (title.classList.contains("info-title")) {
     title.classList.remove("info-title");
