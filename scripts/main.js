@@ -157,14 +157,14 @@ function updateGuessStat() {
   const guessStats = document.getElementById("game-stats");
   if (gameState.hasWon) {
     guessStats.innerHTML = `<center>You win!</center>`;
-    guessStats.innerHTML += `<center>The guesses were asdpofjpoqwier</center>`;
+    guessStats.innerHTML += `<center>The guesses were TBD(win)</center>`;
     return;
   }
 
   if (gameState.guesses.length === maxGameLength) {
     guessStats.innerHTML = `<center>You lost...</center>`;
     // TODO: actually show the guesses you noob
-    guessStats.innerHTML += `<center>The guesses were apsdoijpoqweifi</center>`;
+    guessStats.innerHTML += `<center>The guesses were TBD(loss)</center>`;
   } else {
     guessStats.innerHTML = `Guess: ${gameState.guesses.length + 1} / ${maxGameLength}`;
   }
