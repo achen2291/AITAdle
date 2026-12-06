@@ -240,7 +240,7 @@ function handleInput() {
 }
 
 function copyStats() {
-  let output = `Hivemindle #${gameNumber}\n`;
+  let output = `AITAdle #${gameNumber}\n`;
   if (!gameState.hasWon) {
     output += `X/${maxGameLength}\n`;
   } else {
@@ -400,14 +400,14 @@ function copyStats() {
     if (navigator.canShare) {
       navigator
         .share({
-          title: "Hivemindle",
+          title: "AITAdle",
           text: output,
-          url: "https://hivemindle.com",
+          url: "https://AITAdle.com",
         })
         .catch((error) => console.log("Share failed: ", error));
     }
   } else {
-    output += `https://hivemindle.com`;
+    output += `https://AITAdle.com`;
     navigator.clipboard.writeText(output);
     displayToast();
   }
@@ -745,7 +745,7 @@ function switchState(event) {
   }
 
   if (overlayElement.style.display === "flex") {
-    title.innerHTML = `HIVEMINDLE`;
+    title.innerHTML = `AITAdle`;
     overlayElement.style.display = "none";
     return;
   }
