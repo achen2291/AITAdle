@@ -172,7 +172,7 @@ function updateGuessStat() {
 
 function convertToShareButton() {
   // TODO: convert submit button to share button instead
-  const containerElement = document.getElementById("input-container");
+  const containerElement = document.getElementById("button-container");
   const shareButtonElement = document.createElement("button");
   shareButtonElement.setAttribute("id", "share-button");
   containerElement.innerHTML = "";
