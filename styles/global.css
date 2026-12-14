@@ -135,33 +135,18 @@ img {
 }
 
 @media screen and (max-height: 900px) {
-  #title-container {
-    width: 275px;
-    height: 275px;
-  }
-
   #text-container {
     width: 275px;
   }
 }
 
 @media screen and (max-height: 850px) {
-  #title-container {
-    width: 250px;
-    height: 250px;
-  }
-
   #text-container {
     width: 250px;
   }
 }
 
 @media screen and (max-height: 825px) {
-  #title-container {
-    width: 225px;
-    height: 225px;
-  }
-
   #text-container {
     width: 225px;
   }
@@ -176,36 +161,15 @@ img {
 }
 
 @media screen and (max-height: 785px) {
-  #title-container {
-    width: 200px;
-    height: 200px;
-  }
-
   #text-container {
     width: 200px;
   }
 }
 
 @media screen and (max-height: 760px) {
-  #title-container {
-    height: 175px;
-  }
-
   #text-container {
     height: 175;
     font-size: 20px;
-  }
-}
-
-@media screen and (max-height: 725px) {
-  #title-container {
-    height: 150px;
-  }
-}
-
-@media screen and (max-height: 700px) {
-  #title-container {
-    height: 125px;
   }
 }
 
@@ -213,4 +177,10 @@ img {
   #info-card {
     margin-top: 20px;
   }
+}
+
+#info-card,
+#title-container,
+#text-container {
+  width: 100%;
 }

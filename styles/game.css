@@ -61,6 +61,8 @@
   margin-bottom: 10px;
   border-radius: 8px;
   background-color: #eff7ff;
+  height: auto;
+  align-items: center;
 }
 
 #title {
